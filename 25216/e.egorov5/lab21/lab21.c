@@ -7,7 +7,6 @@ static volatile sig_atomic_t beep_count = 0;
 static volatile sig_atomic_t quit_requested = 0;
 
 static void handle_sigint(int sig) {
-    (void)sig;
     beep_count++;
     ssize_t res = write(STDOUT_FILENO, "\a", 1);
     (void)res;
