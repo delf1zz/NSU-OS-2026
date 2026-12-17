@@ -9,11 +9,9 @@ static volatile sig_atomic_t quit_requested = 0;
 static void handle_sigint(int sig) {
     beep_count++;
     ssize_t res = write(STDOUT_FILENO, "\a", 1);
-    (void)res;
 }
 
 static void handle_sigquit(int sig) {
-    (void)sig;
     quit_requested = 1;
 }
 
