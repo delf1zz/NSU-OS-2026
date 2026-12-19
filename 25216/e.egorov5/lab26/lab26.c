@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void) {
+int main() {
     FILE *fp = popen("tr 'a-z' 'A-Z'", "w");
     if (fp == NULL) {
         perror("popen");
