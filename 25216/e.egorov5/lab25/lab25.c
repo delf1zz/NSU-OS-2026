@@ -4,7 +4,7 @@
 #include <unistd.h>
 #include <sys/wait.h>
 
-int main(void) {
+int main() {
     int fd[2];
     pid_t pid;
 
